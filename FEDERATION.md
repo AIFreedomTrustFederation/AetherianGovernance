@@ -69,3 +69,32 @@ The Living Spectrum, Green Zone, Eternal Breath, awakening of imagination, parad
 Repository application (proposed): Map the Twelve Living Stones to existing decision records, authorization, independent review, protected dissent, abstention and appeal; never confer authority on a religious identity or treat an AI as infallible. Preserve constitutional adoption and separation-of-duties gates.
 
 Before implementation, inspect existing contracts and reuse their owners; distinguish proposed, adopted, implemented, verified and operational states. Do not create duplicate engines, fake operational evidence, or bypass independent acceptance or protected integration. Reconcile references to the reviewed canonical version before adoption.
+
+## V43 human-approval reconciliation (documentation only)
+
+Status: 2026-12-08 reconciliation against ledger #82 and live PR head 03c822f1c114bef3e228e92f67aad17c48af9773. Documentation only: this adds the classification below and changes no code, behavior, permissions, rulesets, required checks, release hold, consent, privacy, attribution, licensing or opt-out. The PR stays a draft and is not merged. No production activation or independent acceptance is claimed.
+
+### Findings (policy instances)
+
+| File:lines | Gate / finding | Class | Disposition |
+|---|---|---|---|
+| `README.md:24` | A person governs own identity/private data; a trust may delegate operational authority; a repository may permit agent tests but not publish releases; AI may explain a transaction but not sign it; deployment health checks still require human approval before switching production traffic. | A2/A3 | Retained. This is the repository's consent/sovereignty boundary, not a blanket engineering gate. |
+| `README.md:45` | Wallet, treasury, value, custody, escrow and economic policy require explicit human authority and auditable consent. | A3 | Retained. New financial authority and custody are A3. |
+| `README.md:87` | Until a separately tested implementation exists, an authorized human must review high-impact operations in the executing system; preserve approver identity, delegation scope/expiry, policy version, decision evidence and outcome; an AI recommendation, metadata field or successful Git command is not authorization. | A2/A3 | Retained. Strong sovereignty/evidence boundary; no change. |
+| `FEDERATION.md:43` | Validation validates federation contracts, not human authorization. | A0/A1 | Retained. Keeps verification and authorization distinct. |
+
+Class key: A0 routine engineering, automated verification sufficient; A1 routine engineering with review/tests but no substantive human authorization; A2 sensitive, requiring explicit standing authorization, independent verification and predefined limits; A3 sovereign, covering constitutional change, new financial authority, expanded agent privileges, private-information disclosure without consent, destructive canonical operations and binding legal commitments.
+
+### Scope
+
+8 files with approval-language hits; 4 policy instances classified. Human-approval mentions outside the policy files are prose, creative, UI or data-schema notes, not approval gates. The full machine-readable inventory (506 lines / 306 files) is in the V43 scratch ledger; this section records the policy instances that govern the repository.
+
+### Preserved
+
+- Local sovereignty, consent, privacy and attribution remain authoritative.
+- No release hold is weakened; no new standing authorization is granted.
+
+### Non-claims
+
+- No merge, no deploy, no production change, no ruleset or required-check change, and no independent acceptance.
+- This commit is documentation-only; it does not enact runtime policy, grant authority or publish/deploy anything.
