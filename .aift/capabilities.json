@@ -1,6 +1,6 @@
 {
   "repo": "AetherianGovernance",
-  "path": "/data/data/com.termux/files/home/AIFT/AetherianGovernance",
+  "path": "${AIFT_WORKSPACE}/AetherianGovernance",
   "capabilities": [
     {
       "name": "status",
